@@ -3,6 +3,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Client",
+            "request": "launch",
+            "mainClass": "Client",
+            "projectName": "Java-OOP-DSA_8251d51a"
+        },
+        {
+            "type": "java",
             "name": "client",
             "request": "launch",
             "mainClass": "client",
